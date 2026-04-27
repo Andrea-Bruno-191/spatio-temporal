@@ -1,0 +1,1 @@
+This repository follows the book Spatio-Temporal Analysis in R by Cristopher Wikle, Andrew Zammit-Mangion, and Noel Cressie. The book is available on their website, spacetimewithr.org. 
